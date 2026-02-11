@@ -1,7 +1,7 @@
 chainlit
 langchain
 langchain-openai
-langchain-core==0.3.60
+langchain-core==1.2.11
 langgraph-supervisor
 faiss-cpu
 dotenv
